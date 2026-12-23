@@ -1,0 +1,6 @@
+{
+  "name": "BusGo",
+  "description": "Book intercity buses across India with live seat selection, 5-minute atomic seat reservation, multilingual support, digital QR tickets, and fleet tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
